@@ -1,0 +1,24 @@
+migration:
+  objects:
+    - name: Product2
+      fields:
+        - Name
+        - ProductCode
+        - Description
+        - IsActive
+      filter: "IsActive = true"
+
+    - name: Pricebook2
+      fields:
+        - Name
+        - IsActive
+        - IsStandard
+      filter: "IsActive = true"
+
+    - name: PricebookEntry
+      fields:
+        - Product2Id
+        - Pricebook2Id
+        - UnitPrice
+        - IsActive
+      filter: "IsActive = true"

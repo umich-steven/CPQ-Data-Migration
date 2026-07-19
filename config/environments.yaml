@@ -1,0 +1,8 @@
+environments:
+  sandbox:
+    alias: my-sandbox
+    description: Development sandbox
+
+  production:
+    alias: my-prod
+    description: Production org
